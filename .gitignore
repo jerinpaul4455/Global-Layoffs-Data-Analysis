@@ -1,0 +1,16 @@
+# Temporary files
+*.tmp
+*.log
+
+# Database backup files
+*.bak
+*.backup
+
+# Environment and system files
+.env
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.idea/
+.vscode/
